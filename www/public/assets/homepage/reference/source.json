@@ -1,0 +1,312 @@
+{
+  "reference": "AMPLUS-X_homepage_concept.png",
+  "width": 2170,
+  "height": 12245,
+  "crops": {
+    "hero-globe": [
+      754,
+      130,
+      682,
+      914
+    ],
+    "hero-city": [
+      0,
+      130,
+      90,
+      884
+    ],
+    "hero-right": [
+      2078,
+      130,
+      90,
+      880
+    ],
+    "global-globe": [
+      754,
+      2195,
+      1416,
+      728
+    ],
+    "network-diagram": [
+      868,
+      2923,
+      1248,
+      486
+    ],
+    "trustpilot-art": [
+      1420,
+      3476,
+      750,
+      394
+    ],
+    "tech-diagram": [
+      850,
+      5106,
+      1320,
+      704
+    ],
+    "verification": [
+      620,
+      1880,
+      426,
+      278
+    ],
+    "faq-art": [
+      0,
+      10500,
+      950,
+      740
+    ],
+    "brand-bridge": [
+      94,
+      1138,
+      205,
+      84
+    ],
+    "brand-p100": [
+      366,
+      1150,
+      146,
+      50
+    ],
+    "brand-persona": [
+      570,
+      1143,
+      236,
+      61
+    ],
+    "brand-startitup": [
+      872,
+      1143,
+      255,
+      63
+    ],
+    "testimonial-ivo": [
+      110,
+      6850,
+      465,
+      990
+    ],
+    "testimonial-elisa": [
+      610,
+      6850,
+      468,
+      990
+    ],
+    "testimonial-antonio": [
+      1116,
+      6850,
+      470,
+      990
+    ],
+    "testimonial-sarah": [
+      1616,
+      6850,
+      468,
+      990
+    ],
+    "step-order": [
+      116,
+      1880,
+      426,
+      278
+    ],
+    "step-payment": [
+      1126,
+      1880,
+      426,
+      278
+    ],
+    "step-delivery": [
+      1640,
+      1880,
+      428,
+      278
+    ],
+    "security-icons": [
+      816,
+      4492,
+      1260,
+      386
+    ],
+    "reviews-audience": [
+      118,
+      4346,
+      300,
+      70
+    ],
+    "footer-map": [
+      1756,
+      11322,
+      410,
+      180
+    ],
+    "logo": [
+      96,
+      35,
+      352,
+      73
+    ],
+    "currency-eur": [
+      55,
+      4987,
+      82,
+      82
+    ],
+    "team-0": [
+      250,
+      9290,
+      214,
+      214
+    ],
+    "team-1": [
+      744,
+      9296,
+      214,
+      214
+    ],
+    "team-2": [
+      1240,
+      9298,
+      214,
+      214
+    ],
+    "team-3": [
+      1732,
+      9294,
+      214,
+      214
+    ],
+    "payment-sepa": [
+      125,
+      8550,
+      230,
+      78
+    ],
+    "payment-faster": [
+      555,
+      8535,
+      200,
+      100
+    ],
+    "payment-ach": [
+      950,
+      8550,
+      190,
+      80
+    ],
+    "payment-fednow": [
+      1345,
+      8550,
+      250,
+      80
+    ],
+    "payment-pix": [
+      1760,
+      8535,
+      250,
+      90
+    ],
+    "payment-bre": [
+      130,
+      8770,
+      90,
+      86
+    ],
+    "payment-visa": [
+      540,
+      8785,
+      138,
+      60
+    ],
+    "payment-mastercard": [
+      935,
+      8770,
+      100,
+      76
+    ],
+    "payment-applepay": [
+      1335,
+      8785,
+      150,
+      66
+    ],
+    "payment-gpay": [
+      1750,
+      8785,
+      125,
+      62
+    ],
+    "global-stars": [
+      0,
+      2195,
+      750,
+      120
+    ],
+    "faq-bank": [
+      1124,
+      9980,
+      80,
+      80
+    ],
+    "faq-wallet": [
+      1124,
+      10702,
+      80,
+      80
+    ],
+    "faq-shield": [
+      1124,
+      10830,
+      80,
+      80
+    ],
+    "faq-document": [
+      1124,
+      10961,
+      80,
+      80
+    ],
+    "faq-book": [
+      1124,
+      11090,
+      80,
+      80
+    ],
+    "footer-map-clean": [
+      1790,
+      11322,
+      375,
+      90
+    ]
+  },
+  "generatedBackgrounds": {
+    "hero-background.webp": {
+      "sourceRegion": [
+        0,
+        130,
+        2170,
+        914
+      ],
+      "method": "imagegen: foreground removal and background reconstruction"
+    },
+    "team-background.webp": {
+      "sourceRegion": [
+        0,
+        8990,
+        2170,
+        964
+      ],
+      "method": "imagegen: foreground removal and background reconstruction"
+    },
+    "global-background.webp": {
+      "sourceRegion": [
+        0,
+        2195,
+        754,
+        728
+      ],
+      "method": "imagegen: foreground removal and background reconstruction"
+    }
+  }
+}

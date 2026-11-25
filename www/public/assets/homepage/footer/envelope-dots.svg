@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1612 976" fill="none">
+  <!-- Mobile annotation: body starts at 42% of a 393px viewport, with a 172px height. -->
+  <defs>
+    <pattern id="envelope-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="2.7" fill="#369fff"/>
+    </pattern>
+    <mask id="envelope-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="1612" height="976">
+      <rect x="760" y="95" width="980" height="640" rx="4" fill="white"/>
+      <path d="M760 95 1250 425 1740 95M760 735 1095 330M1740 735 1405 330" stroke="black" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect width="1612" height="976" fill="url(#envelope-dots)" mask="url(#envelope-shape)"/>
+</svg>

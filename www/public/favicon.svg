@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>AMPLUS-X</title>
+  <defs>
+    <linearGradient id="front" x1="85" y1="0" x2="198" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0085fd"/>
+      <stop offset="1" stop-color="#008cff"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="150" y1="61" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#009cfd"/>
+      <stop offset="1" stop-color="#00c8f5"/>
+    </linearGradient>
+    <linearGradient id="foot" x1="66" y1="108" x2="124" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0081fc"/>
+      <stop offset="1" stop-color="#009cff"/>
+    </linearGradient>
+    <clipPath id="a">
+      <path d="M0 108 85 0h27l86 108h-43L98 36l-56 72Z"/>
+    </clipPath>
+  </defs>
+  <path fill="#fff" d="M0 0h256v256H0Z"/>
+  <g transform="translate(32 80.873) scale(.872727)">
+    <path fill="#004dfe" d="M0 108 85 0h27l86 108h-43L98 36l-56 72Z"/>
+    <path fill="url(#front)" clip-path="url(#a)" d="M85 0h27l86 108h-43L77 12Z"/>
+    <path fill="url(#foot)" d="m66 108 39-48 19 22-21 26Z"/>
+    <path fill="url(#cyan)" d="m150 35 28-35h42l-49 61Z"/>
+  </g>
+</svg>
