@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1370" viewBox="0 0 900 1370" role="img" aria-labelledby="title description">
+<title id="title">Qui autorise la demande ?</title>
+<desc id="description">Garde par un prestataire. Le prestataire gère les clés. Autogarde. Vous gérez les clés de signature. Les enregistrements restent sur le réseau.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#0066ff" stroke-width="1.5"/></marker></defs>
+<rect width="900" height="1370" rx="28" fill="#f3f9ff"/>
+<text x="48" y="65" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#102a4b">Qui autorise la demande ?</text>
+<text x="48" y="115" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#496280">Deux exemples avec des clés de signature</text>
+<rect x="36" y="160" width="828" height="540" rx="24" fill="#ffffff" stroke="#c8ddf2" stroke-width="2"/>
+<text x="68" y="214" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#102a4b">Garde par un prestataire</text>
+<rect x="110" y="244" width="680" height="80" rx="16" fill="#eaf3ff"/>
+<text x="142" y="295" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="400" fill="#102a4b">Vous demandez une action</text>
+<path d="M450 330 v30" fill="none" stroke="#0066ff" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="110" y="374" width="680" height="130" rx="16" fill="#102a4b"/>
+<text x="142" y="424" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Le prestataire signe</text>
+<text x="142" y="470" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#70d3ff">Le prestataire gère les clés</text>
+<path d="M450 510 v30" fill="none" stroke="#0066ff" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="110" y="554" width="680" height="80" rx="16" fill="#eaf3ff"/>
+<text x="142" y="605" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="400" fill="#102a4b">Le réseau enregistre l’action</text>
+<text x="68" y="675" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#496280">L’accès suit les règles du compte du service.</text>
+<rect x="36" y="730" width="828" height="540" rx="24" fill="#ffffff" stroke="#c8ddf2" stroke-width="2"/>
+<text x="68" y="784" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#102a4b">Autogarde</text>
+<rect x="110" y="814" width="680" height="80" rx="16" fill="#eaf3ff"/>
+<text x="142" y="865" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="400" fill="#102a4b">Vous demandez une action</text>
+<path d="M450 900 v30" fill="none" stroke="#0066ff" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="110" y="944" width="680" height="130" rx="16" fill="#102a4b"/>
+<text x="142" y="994" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Votre portefeuille signe</text>
+<text x="142" y="1040" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#70d3ff">Vous gérez les clés de signature</text>
+<path d="M450 1080 v30" fill="none" stroke="#0066ff" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="110" y="1124" width="680" height="80" rx="16" fill="#eaf3ff"/>
+<text x="142" y="1175" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="400" fill="#102a4b">Le réseau enregistre l’action</text>
+<text x="68" y="1245" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#496280">La récupération suit la sauvegarde prévue.</text>
+<text x="48" y="1330" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#102a4b">Les enregistrements restent sur le réseau.</text>
+</svg>
